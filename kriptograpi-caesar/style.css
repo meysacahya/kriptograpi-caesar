@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffd6ec, #d6e4ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container{
+  background: rgba(255,255,255,0.9);
+  padding: 35px;
+  width: 420px;
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+h1{
+  color: #ff5fa2;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+p{
+  color: #555;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+textarea,
+input{
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: 2px solid #c7d7ff;
+  border-radius: 15px;
+  font-size: 16px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+textarea:focus,
+input:focus{
+  border-color: #ff8dc7;
+}
+
+.button-group{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+button{
+  background: linear-gradient(135deg, #ff9ecf, #8bb8ff);
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover{
+  transform: scale(1.05);
+}
+
+h3{
+  margin-top: 25px;
+  color: #6a5acd;
+}
+
+#result{
+  margin-top: 15px;
+  background: #f5f7ff;
+  padding: 15px;
+  border-radius: 15px;
+  color: #ff5fa2;
+  font-size: 20px;
+  font-weight: bold;
+}

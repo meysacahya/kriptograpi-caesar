@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kriptografi Caesar Cipher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Kriptografi Caesar Cipher</h1>
+
+  <p>
+    Caesar Cipher adalah metode kriptografi sederhana
+    dengan cara menggeser huruf berdasarkan jumlah tertentu.
+  </p>
+
+  <textarea id="text" placeholder="Masukkan teks"></textarea>
+
+  <input type="number" id="shift" placeholder="Jumlah shift">
+
+  <div class="button-group">
+    <button onclick="encrypt()">Enkripsi</button>
+    <button onclick="decrypt()">Dekripsi</button>
+  </div>
+
+  <h3>Hasil:</h3>
+  <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
